@@ -1,0 +1,108 @@
+
+Action: search_kb({"query":"export code download project GitHub"})
+Observation: {
+  "query": "export code download project GitHub",
+  "results": [
+    {
+      "path": "dev-environment/code-download-and-github-integration.md",
+      "title": "Code Download & GitHub Integration",
+      "score": 0.4073,
+      "matched_section": {
+        "heading": "What's Included & Excluded",
+        "preview": "What's Included & Excluded\nWhen pushing to GitHub or importing from GitHub:\n\n- **Included:** All source files, configuration, and package manifests.\n- **Excluded:** `node_modules`, database data, and environment variables (for security).\n\nYou will need to set up environment variables separately in y"
+      },
+      "category": "dev-environment"
+    },
+    {
+      "path": "visual-guides/github-integration.md",
+      "title": "Connect GitHub / Export Your Code",
+      "score": 0.4729,
+      "matched_section": {
+        "heading": "Steps",
+        "preview": "Steps\n1. Open the **GitHub / Export** option for your app: in the chat input, click **+** and choose **Save to GitHub** (shown as **Save to repository** when GitLab is available on your account). On mobile, choose **Save to GitHub** from the chat input's settings sheet.\n2. Click **Connect GitHub** a"
+      },
+      "category": "visual-guides"
+    },
+    {
+      "path": "dev-environment/saving-your-app-to-github.md",
+      "title": "Saving your app to GitHub",
+      "score": 0.5005,
+      "matched_section": {
+        "heading": "Opening Save to GitHub",
+        "preview": "Opening Save to GitHub\nIn your app's chat, click **+** in the prompt box and choose **Save to GitHub**. On a phone, Save to GitHub opens as a panel from the bottom of the screen.\n\nIf your account also offers GitLab or Bitbucket, **Save to GitHub** opens the Git provider dialog instead; see Code Down"
+      },
+      "category": "dev-environment"
+    },
+    {
+      "path": "visual-guides/env-after-export.md",
+      "title": "Set Env Vars & DB After a GitHub Export",
+      "score": 0.5312,
+      "matched_section": {
+        "heading": "Video walkthrough",
+        "preview": "Video walkthrough\nWatch the walkthrough (1:06)"
+      },
+      "category": "visual-guides"
+    },
+    {
+      "path": "visual-guides/edit-code-terminal.md",
+      "title": "Edit Code in VS Code + Terminal, Then Republish",
+      "score": 0.5424,
+      "matched_section": {
+        "heading": "Plan Requirements",
+        "preview": "Plan Requirements\n> **Note:** The **Code** button (VS Code viewing) and **Save to GitHub** are available only on **paid plans (Standard or above)**. Free-plan users will not see the Code button and cannot push to GitHub. If you're on a Free plan and need these features, upgrade to Standard or above."
+      },
+      "category": "visual-guides"
+    },
+    {
+      "path": "dev-environment/importing-a-github-repository.md",
+      "title": "Importing a GitHub repository into Emergent",
+      "score": 0.5496,
+      "matched_section": {
+        "heading": "Private repositories your connected account can't see",
+        "preview": "Private repositories your connected account can't see\nTo import a private repo that isn't visible via your connected GitHub account, you have these options:\n\n- Provide a **Personal Access Token (PAT)** with repo access.\n- Use **SSH** authentication.\n- Temporarily **make the repo public**, import it,"
+      },
+      "category": "dev-environment"
+    },
+    {
+      "path": "visual-guides/env-not-in-export.md",
+      "title": "Why .env Secrets and the DB Aren't in Your GitHub Export",
+      "score": 0.5634,
+      "matched_section": {
+        "heading": "Steps",
+        "preview": "Steps\n1. Environment secrets and the DB URI are deliberately excluded \u2014 they can hold your LLM or Stripe keys.\n2. On Emergent click **Republish** and open the **Secrets** tab to copy your keys.\n3. Get the DB URI from **System keys** or the **Database** tab.\n4. In your repo's `backend` folder create "
+      },
+      "category": "visual-guides"
+    },
+    {
+      "path": "video-agent/what-is-the-video-agent.md",
+      "title": "What is the Video Agent?",
+      "score": 0.6022,
+      "matched_section": {
+        "heading": "Can I download my finished video?",
+        "preview": "Can I download my finished video?\nYes. Once a video has finished rendering you can download it in two ways:\n\n- **From the app** \u2014 use the Download button in the video panel header or on the feedback share card. A spinner shows while the file is being fetched; wait for it to finish before clicking ag"
+      },
+      "category": "video-agent"
+    },
+    {
+      "path": "visual-guides/export-data.md",
+      "title": "Export or Back Up Your Data",
+      "score": 0.6089,
+      "matched_section": {
+        "heading": "Steps",
+        "preview": "Steps\n1. Click **Manage** (web app) or **Republish** (mobile app) \u2192 **Database**, and copy your **Website name / App name** and **MongoDB connection URL**.\n2. Click **Go to database**, paste your **App name** and **MongoDB URL**, then click **Access Database Securely**.\n3. Select the collection you "
+      },
+      "category": "visual-guides"
+    },
+    {
+      "path": "visual-guides/db-dump.md",
+      "title": "Download a Database Dump",
+      "score": 0.6194,
+      "matched_section": {
+        "heading": "Steps",
+        "preview": "Steps\n1. Click **Manage** \u2192 **Database**, and copy your **App name** and **Mongo URL**.\n2. Click **View database**, paste your **App name** and **MongoDB URL**, then click **Access Database Securely**.\n3. Choose **Preview** or **Production** at the top, then select a collection and click **Advanced "
+      },
+      "category": "visual-guides"
+    }
+  ],
+  "total_results": 10
+}
